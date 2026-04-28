@@ -20,6 +20,7 @@ export default function App() {
     if (task.trim() === "") {
       Alert.alert("Error", "Shkruaj task-un");
       return;
+      //Komenti i shtuar
     }
 
     const newTask = {
